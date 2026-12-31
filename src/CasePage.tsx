@@ -1,4 +1,4 @@
-import { Footer, ImageCard, Tag } from "@pikonen/second-design-system";
+import { Footer, ImageCard, Link, Tag } from "@pikonen/second-design-system";
 import { CASE_IMAGE, CASE_IMAGE_ALT, findCase } from "./cases";
 import { useContent } from "./content";
 import { SiteHeader } from "./SiteHeader";
@@ -29,9 +29,9 @@ export function CasePage({ id }: CasePageProps) {
 
       <div className="mx-auto flex w-full max-w-[960px] flex-1 flex-col">
         <main className="flex flex-1 flex-col gap-32 px-16 pt-16 pb-40 md:pt-24 md:pb-48">
-          <a href="#/search" className="w-fit text-body-medium text-slate-500 hover:text-slate-900">
+          <Link href="#/search" variant="muted" className="w-fit text-body-medium">
             {content["label.Case_Back"]}
-          </a>
+          </Link>
 
           {!item && <h1 className="ds-text-h1 text-slate-900">{content["label.Case_NotFound"]}</h1>}
 

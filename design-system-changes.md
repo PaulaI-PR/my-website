@@ -1,7 +1,7 @@
 # Design system change list
 
 Gaps found on the portfolio site with `@pikonen/second-design-system` 0.2.0, in
-priority order. The site is now on 0.3.0. Component changes start in Figma. Proposed prop and component
+priority order. The site is now on 0.4.0. Component changes start in Figma. Proposed prop and component
 names are suggestions.
 
 ## 1. Move Code Connect out of runtime dependencies (done in 0.2.1)
@@ -9,15 +9,11 @@ names are suggestions.
 `@figma/code-connect` is now under `devDependencies`, so consuming apps no longer
 install it.
 
-## 2. Links that look like buttons or text links
+## 2. Links that look like buttons or text links (done in 0.4.0)
 
-- **Now:** `Button` always renders `<button>`, including `variant="link"`.
-  Contact puts `ds-button` classes on `<a>` elements for the social links.
-  "Back to search", "View case", phone and email are hand-styled links.
-- **Change:** let `Button` render `<a>` when given `href`, and add a text link
-  style or `Link` component (default, muted and underlined).
-- **Done when:** the site uses no `ds-button` class names and no hand-styled
-  text links.
+`Button` renders `<a>` when given `href`, and there is a new `Link` component
+(default, muted, underlined). Figma has no text link component yet; add one to
+match.
 
 ## 3. Error state on Input and Textarea (done in 0.3.0)
 

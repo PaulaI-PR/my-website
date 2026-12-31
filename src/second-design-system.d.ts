@@ -1,6 +1,6 @@
 // Type declarations for @pikonen/second-design-system, which ships plain
 // JavaScript with no .d.ts. Written by hand from the published dist/index.js
-// (0.3.0) — every prop and default below is read from that source, none is
+// (0.4.0) — every prop and default below is read from that source, none is
 // guessed. This file is a stopgap: the types belong in the package itself, and
 // once it ships them this file should be deleted.
 //
@@ -10,6 +10,7 @@
 
 declare module "@pikonen/second-design-system" {
   import type {
+    AnchorHTMLAttributes,
     ButtonHTMLAttributes,
     HTMLAttributes,
     InputHTMLAttributes,
@@ -26,8 +27,18 @@ declare module "@pikonen/second-design-system" {
     icon?: ReactNode;
     /** Shows a spinner in place of `icon`, and disables the button. */
     loading?: boolean;
+    /** Renders an <a> with the same look. */
+    href?: string;
+    target?: string;
+    rel?: string;
   }
   export function Button(props: ButtonProps): JSX.Element;
+
+  export interface LinkProps extends AnchorHTMLAttributes<HTMLAnchorElement> {
+    /** Default "default". */
+    variant?: "default" | "muted" | "underlined";
+  }
+  export function Link(props: LinkProps): JSX.Element;
 
   /** Props land on the <input>; `className` lands on the wrapper. */
   export interface InputProps extends Omit<InputHTMLAttributes<HTMLInputElement>, "size"> {

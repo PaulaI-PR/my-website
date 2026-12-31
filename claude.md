@@ -8,7 +8,7 @@ Figma), not something to build ad hoc here.
 ## Using design-system components
 Never write a raw HTML element (`<button>`, etc.) where a design-system
 component already exists for it — use the real component (`Button`,
-`Navigation`, `Input`, `Textarea`, etc.), even if hand-writing one would look
+`Link`, `Navigation`, `Input`, `Textarea`, etc.), even if hand-writing one would look
 identical. This has gone wrong before.
 
 The package ships no contracts and no TypeScript types. Its props are typed by
@@ -34,7 +34,7 @@ commented where it is used:
 - Text styles come from the package (`ds-text-h1`, `ds-text-lead`, `ds-text-p`
   …). It has none for body, body-medium or subtle: those live in
   `src/styles.css` as `text-body`, `text-body-medium`, `text-subtle`.
-- No Label component, no icons, no link-styled Button.
+- No Label component, no icons.
 
 ## Layout & responsive widths
 - One breakpoint seam: `md:`. The Figma designs provide a mobile frame (~390px)

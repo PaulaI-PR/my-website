@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from "react";
-import { Button, Footer, Input, Textarea } from "@pikonen/second-design-system";
+import { Button, Footer, Input, Link, Textarea } from "@pikonen/second-design-system";
 import { useContent } from "./content";
 import { InstagramIcon, LinkedInIcon, WhatsAppIcon, type SocialIcon } from "./SocialIcons";
 import { SiteHeader } from "./SiteHeader";
@@ -15,10 +15,8 @@ import { SiteHeader } from "./SiteHeader";
 // rounds up to 4.
 //
 // Where the design system falls short, and how it is covered here:
-// - Button renders a <button> only, with no way to render a link. The social
-//   links are anchors carrying Button's own icon-circle classes, so they look
-//   and behave exactly like the component; Button just cannot be one. That
-//   circle is 40px, against the frame's 44px — the component wins.
+// - The social links are icon-circle Buttons with an href: 40px, against the
+//   frame's 44px — the component wins.
 // - There is no backend for the form, so "sending" validates and then shows a
 //   confirmation. Nothing leaves the browser.
 
@@ -88,17 +86,13 @@ export function ContactPage() {
               <div className="flex flex-col gap-4">
                 <dt className="text-slate-500">{content["label.Contact_PhoneLabel"]}</dt>
                 <dd className="text-slate-900">
-                  <a href={`tel:${phone.replace(/\s/g, "")}`} className="hover:underline">
-                    {phone}
-                  </a>
+                  <Link href={`tel:${phone.replace(/\s/g, "")}`}>{phone}</Link>
                 </dd>
               </div>
               <div className="flex flex-col gap-4">
                 <dt className="text-slate-500">{content["label.Contact_EmailLabel"]}</dt>
                 <dd className="text-slate-900">
-                  <a href={`mailto:${address}`} className="hover:underline">
-                    {address}
-                  </a>
+                  <Link href={`mailto:${address}`}>{address}</Link>
                 </dd>
               </div>
             </dl>
@@ -108,13 +102,12 @@ export function ContactPage() {
               <ul className="flex items-center gap-12">
                 {SOCIAL.map((network) => (
                   <li key={network.name}>
-                    <a
+                    <Button
                       href={network.href}
+                      shape="icon-circle"
                       aria-label={network.name}
-                      className="ds-button ds-button--default ds-button--icon-circle"
-                    >
-                      <network.Icon />
-                    </a>
+                      icon={<network.Icon />}
+                    />
                   </li>
                 ))}
               </ul>

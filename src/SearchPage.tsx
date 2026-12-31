@@ -1,4 +1,4 @@
-import { Footer, ImageCard, Tag } from "@pikonen/second-design-system";
+import { Footer, ImageCard, Link, Tag } from "@pikonen/second-design-system";
 import { CASE_IMAGE, CASE_IMAGE_ALT, searchCases } from "./cases";
 import { useContent } from "./content";
 import { SiteHeader } from "./SiteHeader";
@@ -71,18 +71,13 @@ export function SearchPage({ query }: SearchPageProps) {
                       ))}
                     </div>
                     <h2 className="ds-text-large text-slate-900">
-                      <a href={`#/case/${item.id}`} className="hover:underline">
-                        {item.title}
-                      </a>
+                      <Link href={`#/case/${item.id}`}>{item.title}</Link>
                     </h2>
                     <p className="ds-text-p text-slate-800">{item.summary}</p>
                     <p className="text-body text-slate-500">{item.year}</p>
-                    <a
-                      href={`#/case/${item.id}`}
-                      className="w-fit text-body-medium text-slate-900 underline underline-offset-4 hover:text-slate-500"
-                    >
+                    <Link href={`#/case/${item.id}`} variant="underlined" className="w-fit text-body-medium">
                       {content["label.Results_ViewCase"]}
-                    </a>
+                    </Link>
                   </div>
                 </li>
               ))}
