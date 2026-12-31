@@ -63,7 +63,7 @@ export function SearchDialog({ open, onClose, content }: SearchDialogProps) {
     >
       <div className="flex flex-col gap-24 p-24">
         <div className="flex items-center justify-between gap-16">
-          <h2 id="search-dialog-title" className="text-large text-slate-900">
+          <h2 id="search-dialog-title" className="ds-text-large text-slate-900">
             {content["label.Search_Title"]}
           </h2>
           <Button shape="icon" aria-label={content["label.Search_Close"]} onClick={onClose} icon={<CloseIcon />} />

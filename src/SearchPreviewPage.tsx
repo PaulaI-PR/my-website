@@ -29,12 +29,12 @@ export function SearchPreviewPage() {
       <div className="mx-auto flex w-full max-w-[960px] flex-1 flex-col">
         <main className="flex flex-1 flex-col gap-40 px-16 pt-16 pb-40 md:pt-24 md:pb-48">
           <header className="flex flex-col gap-8">
-            <h1 className="text-h1 text-slate-900">{content["label.Preview_Title"]}</h1>
-            <p className="text-lead text-slate-500">{content["label.Preview_Intro"]}</p>
+            <h1 className="ds-text-h1 text-slate-900">{content["label.Preview_Title"]}</h1>
+            <p className="ds-text-lead text-slate-500">{content["label.Preview_Intro"]}</p>
           </header>
 
           <section className="flex flex-col gap-16">
-            <h2 className="text-large text-slate-900">{content["label.Preview_Desktop"]}</h2>
+            <h2 className="ds-text-large text-slate-900">{content["label.Preview_Desktop"]}</h2>
             <iframe
               title={content["label.Preview_Desktop"]}
               src={src}
@@ -43,7 +43,7 @@ export function SearchPreviewPage() {
           </section>
 
           <section className="flex flex-col gap-16">
-            <h2 className="text-large text-slate-900">{content["label.Preview_Mobile"]}</h2>
+            <h2 className="ds-text-large text-slate-900">{content["label.Preview_Mobile"]}</h2>
             <iframe
               title={content["label.Preview_Mobile"]}
               src={src}

@@ -39,15 +39,15 @@ export function SearchPage({ query }: SearchPageProps) {
       <div className="mx-auto flex w-full max-w-[960px] flex-1 flex-col">
         <main className="flex flex-1 flex-col gap-32 px-16 pt-16 pb-40 md:pt-24 md:pb-48">
           <header className="flex flex-col gap-8">
-            <h1 className="text-h1 text-slate-900">{content["label.Results_Title"]}</h1>
+            <h1 className="ds-text-h1 text-slate-900">{content["label.Results_Title"]}</h1>
             {term && (
-              <p className="text-lead text-slate-500" role="status">
+              <p className="ds-text-lead text-slate-500" role="status">
                 {summary}
               </p>
             )}
           </header>
 
-          {!term && <p className="text-p text-slate-800">{content["label.Results_Prompt"]}</p>}
+          {!term && <p className="ds-text-p text-slate-800">{content["label.Results_Prompt"]}</p>}
 
           {results.length > 0 && (
             <ul className="flex flex-col gap-32">
@@ -70,12 +70,12 @@ export function SearchPage({ query }: SearchPageProps) {
                         <Tag key={tag}>{tag}</Tag>
                       ))}
                     </div>
-                    <h2 className="text-large text-slate-900">
+                    <h2 className="ds-text-large text-slate-900">
                       <a href={`#/case/${item.id}`} className="hover:underline">
                         {item.title}
                       </a>
                     </h2>
-                    <p className="text-p text-slate-800">{item.summary}</p>
+                    <p className="ds-text-p text-slate-800">{item.summary}</p>
                     <p className="text-body text-slate-500">{item.year}</p>
                     <a
                       href={`#/case/${item.id}`}

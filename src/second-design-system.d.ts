@@ -1,6 +1,6 @@
 // Type declarations for @pikonen/second-design-system, which ships plain
 // JavaScript with no .d.ts. Written by hand from the published dist/index.js
-// (0.1.1) — every prop and default below is read from that source, none is
+// (0.2.0) — every prop and default below is read from that source, none is
 // guessed. This file is a stopgap: the types belong in the package itself, and
 // once it ships them this file should be deleted.
 //

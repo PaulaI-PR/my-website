@@ -33,13 +33,13 @@ export function CasePage({ id }: CasePageProps) {
             {content["label.Case_Back"]}
           </a>
 
-          {!item && <h1 className="text-h1 text-slate-900">{content["label.Case_NotFound"]}</h1>}
+          {!item && <h1 className="ds-text-h1 text-slate-900">{content["label.Case_NotFound"]}</h1>}
 
           {item && (
             <>
               <header className="flex flex-col gap-16">
-                <h1 className="text-h1 text-slate-900">{item.title}</h1>
-                <p className="text-lead text-slate-500">{item.summary}</p>
+                <h1 className="ds-text-h1 text-slate-900">{item.title}</h1>
+                <p className="ds-text-lead text-slate-500">{item.summary}</p>
                 <dl className="flex flex-wrap items-center gap-x-32 gap-y-16 text-body">
                   <div className="flex flex-col gap-4">
                     <dt className="text-slate-500">{content["label.Case_Role"]}</dt>
@@ -66,16 +66,16 @@ export function CasePage({ id }: CasePageProps) {
 
               <div className="flex flex-col gap-32 md:gap-32">
                 <section className="flex flex-col gap-12">
-                  <h2 className="text-large text-slate-900">{content["label.Case_Challenge"]}</h2>
-                  <p className="text-p text-slate-800">{item.challenge}</p>
+                  <h2 className="ds-text-large text-slate-900">{content["label.Case_Challenge"]}</h2>
+                  <p className="ds-text-p text-slate-800">{item.challenge}</p>
                 </section>
                 <section className="flex flex-col gap-12">
-                  <h2 className="text-large text-slate-900">{content["label.Case_Approach"]}</h2>
-                  <p className="text-p text-slate-800">{item.approach}</p>
+                  <h2 className="ds-text-large text-slate-900">{content["label.Case_Approach"]}</h2>
+                  <p className="ds-text-p text-slate-800">{item.approach}</p>
                 </section>
                 <section className="flex flex-col gap-12">
-                  <h2 className="text-large text-slate-900">{content["label.Case_Outcome"]}</h2>
-                  <p className="text-p text-slate-800">{item.outcome}</p>
+                  <h2 className="ds-text-large text-slate-900">{content["label.Case_Outcome"]}</h2>
+                  <p className="ds-text-p text-slate-800">{item.outcome}</p>
                 </section>
               </div>
             </>

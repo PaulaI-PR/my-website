@@ -86,7 +86,7 @@ export function ContactPage() {
         <main className="flex flex-1 flex-col gap-40 px-16 pt-16 pb-40 md:flex-row md:items-start md:gap-64 md:pt-24 md:pb-48">
           <div className="flex flex-col gap-32 md:flex-1 md:gap-40">
             <header className="flex flex-col gap-8">
-              <h1 className="text-h1 text-slate-900">{content["label.Contact_Title"]}</h1>
+              <h1 className="ds-text-h1 text-slate-900">{content["label.Contact_Title"]}</h1>
               <p className="text-body text-slate-500">{content["label.Contact_Intro"]}</p>
             </header>
 
@@ -130,8 +130,8 @@ export function ContactPage() {
           <div className="flex flex-col md:flex-1">
             {sent ? (
               <div className="flex flex-col gap-16" role="status">
-                <h2 className="text-large text-slate-900">{content["label.Contact_SentTitle"]}</h2>
-                <p className="text-p text-slate-800">{content["label.Contact_SentBody"]}</p>
+                <h2 className="ds-text-large text-slate-900">{content["label.Contact_SentTitle"]}</h2>
+                <p className="ds-text-p text-slate-800">{content["label.Contact_SentBody"]}</p>
                 <Button variant="outline" className="w-fit" onClick={reset}>
                   {content["label.Contact_SendAnother"]}
                 </Button>

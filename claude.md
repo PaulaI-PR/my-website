@@ -31,8 +31,9 @@ the field). A button that shouldn't fill a flex column takes `className="w-fit"`
 
 Known gaps, worked around until the design system covers them — each is
 commented where it is used:
-- No Figma text styles in the package: they live in `src/styles.css` as
-  `text-h1`, `text-lead`, `text-p`, `text-body` … named exactly as in Figma.
+- Text styles come from the package (`ds-text-h1`, `ds-text-lead`, `ds-text-p`
+  …). It has none for body, body-medium or subtle: those live in
+  `src/styles.css` as `text-body`, `text-body-medium`, `text-subtle`.
 - No error state on Input/Textarea: message in `helperText`, `aria-invalid` on
   the field, and the `field-error` class (styles.css) to colour it.
 - No Label component, no icons, no link-styled Button.

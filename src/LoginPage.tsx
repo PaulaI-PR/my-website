@@ -173,12 +173,12 @@ export function LoginPage() {
 
       <main className="mx-auto flex w-full max-w-sm flex-col gap-32 px-16 py-48 md:px-0">
         <header className="flex flex-col gap-8">
-          <h1 className="text-h1 text-slate-900">
+          <h1 className="ds-text-h1 text-slate-900">
             {step === "done"
               ? content["label.Login_DoneTitle"]
               : content["label.Login_Title"]}
           </h1>
-          <p className="text-p text-slate-500">
+          <p className="ds-text-p text-slate-500">
             {step === "done"
               ? content["label.Login_DoneBody"]
               : content["label.Login_Intro"]}
@@ -257,7 +257,7 @@ export function LoginPage() {
 
         {step === "verify" && (
           <form className="flex flex-col gap-24" onSubmit={onSubmit(() => void verify())}>
-            <p className="text-p text-slate-800">
+            <p className="ds-text-p text-slate-800">
               {content["label.Login_CodeSent"].replace("{destination}", sentTo)}
             </p>
 
