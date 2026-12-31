@@ -47,14 +47,3 @@
   --text-subtle: var(--font-size-14);         /* Inter Regular 14 / 20 */
   --text-subtle--line-height: var(--line-height-20);
 }
-
-/* ── Field error state — STOPGAP, owed to the design system ──────────────
-   Input and Textarea have no error state; pages put the message in
-   helperText, mark the field aria-invalid, and add this class to recolour the
-   helper. It reaches into the components' own class names, so it breaks if
-   they are renamed — an `error` prop upstream should replace it. Unlayered and
-   two classes deep, so it outranks the package's one-class rule. */
-.field-error .ds-input__helper,
-.field-error .ds-textarea__helper {
-  color: var(--color-red-600);
-}

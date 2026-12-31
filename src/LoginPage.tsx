@@ -13,10 +13,9 @@ import { requestCode, verifyCode, type Channel } from "./otp";
 // other page. Colours and spacing are the package's tokens; type is the Figma
 // text styles in styles.css.
 //
-// Two things the design system does not cover, worked around rather than
-// invented over: Input has no error state (see `field-error` in styles.css),
-// and there is no Label, so the radio group's legend is styled to match
-// Input's own label (Inter Medium 14 / 20, slate-900).
+// One thing the design system does not cover, worked around rather than
+// invented over: there is no Label, so the radio group's legend is styled to
+// match Input's own label (Inter Medium 14 / 20, slate-900).
 
 // Deliberately loose. The only thing a client can usefully check is that the
 // value has the shape of an address at all; whether it exists, and whether it
@@ -243,9 +242,7 @@ export function LoginPage() {
                   ? content["label.Login_EmailPlaceholder"]
                   : content["label.Login_PhonePlaceholder"]
               }
-              helperText={destinationError ?? undefined}
-              aria-invalid={destinationError ? true : undefined}
-              className={destinationError ? "field-error" : undefined}
+              error={destinationError}
               disabled={pending}
             />
 
@@ -272,9 +269,7 @@ export function LoginPage() {
                 setCodeError(null);
               }}
               placeholder={content["label.Login_CodePlaceholder"]}
-              helperText={codeError ?? undefined}
-              aria-invalid={codeError ? true : undefined}
-              className={codeError ? "field-error" : undefined}
+              error={codeError}
               disabled={pending}
             />
 

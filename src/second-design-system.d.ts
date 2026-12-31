@@ -1,6 +1,6 @@
 // Type declarations for @pikonen/second-design-system, which ships plain
 // JavaScript with no .d.ts. Written by hand from the published dist/index.js
-// (0.2.0) — every prop and default below is read from that source, none is
+// (0.3.0) — every prop and default below is read from that source, none is
 // guessed. This file is a stopgap: the types belong in the package itself, and
 // once it ships them this file should be deleted.
 //
@@ -34,6 +34,8 @@ declare module "@pikonen/second-design-system" {
     label?: ReactNode;
     /** Rendered under the field and linked to it with aria-describedby. */
     helperText?: ReactNode;
+    /** Marks the field invalid. A message replaces helperText; `true` only styles it. */
+    error?: ReactNode;
     /** Default "default" (40px); "small" is 32px. */
     size?: "default" | "small";
     /** Default "top". */
@@ -47,6 +49,8 @@ declare module "@pikonen/second-design-system" {
   export interface TextareaProps extends TextareaHTMLAttributes<HTMLTextAreaElement> {
     label?: ReactNode;
     helperText?: ReactNode;
+    /** Marks the field invalid. A message replaces helperText; `true` only styles it. */
+    error?: ReactNode;
   }
   export function Textarea(props: TextareaProps): JSX.Element;
 

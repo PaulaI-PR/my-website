@@ -77,9 +77,7 @@ export function SearchDialog({ open, onClose, content }: SearchDialogProps) {
             onChange={(event) => setTerm(event.target.value)}
             placeholder={content["label.Search_Placeholder"]}
             autoComplete="off"
-            helperText={error}
-            aria-invalid={error ? true : undefined}
-            className={error ? "field-error" : undefined}
+            error={error}
             action={<Button type="submit">{content["label.Search_Submit"]}</Button>}
           />
         </form>

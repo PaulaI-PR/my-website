@@ -15,12 +15,6 @@ import { SiteHeader } from "./SiteHeader";
 // rounds up to 4.
 //
 // Where the design system falls short, and how it is covered here:
-// - No error state on Input or Textarea. Errors go in helperText, which the
-//   component already links to the field with aria-describedby, and the field
-//   is marked aria-invalid. The helper text is slate in the package, so the
-//   `field-error` class (styles.css) recolours it — by reaching into the
-//   component's own class names, which is fragile and is what an `error` prop
-//   upstream should replace.
 // - Button renders a <button> only, with no way to render a link. The social
 //   links are anchors carrying Button's own icon-circle classes, so they look
 //   and behave exactly like the component; Button just cannot be one. That
@@ -144,9 +138,7 @@ export function ContactPage() {
                   onChange={(event) => setName(event.target.value)}
                   placeholder={content["label.Contact_NamePlaceholder"]}
                   autoComplete="name"
-                  helperText={errors.name}
-                  aria-invalid={errors.name ? true : undefined}
-                  className={errors.name ? "field-error" : undefined}
+                  error={errors.name}
                 />
                 <Input
                   type="email"
@@ -155,18 +147,14 @@ export function ContactPage() {
                   onChange={(event) => setEmail(event.target.value)}
                   placeholder={content["label.Contact_EmailPlaceholder"]}
                   autoComplete="email"
-                  helperText={errors.email}
-                  aria-invalid={errors.email ? true : undefined}
-                  className={errors.email ? "field-error" : undefined}
+                  error={errors.email}
                 />
                 <Textarea
                   label={content["label.Contact_MessageField"]}
                   value={message}
                   onChange={(event) => setMessage(event.target.value)}
                   placeholder={content["label.Contact_MessagePlaceholder"]}
-                  helperText={errors.message}
-                  aria-invalid={errors.message ? true : undefined}
-                  className={errors.message ? "field-error" : undefined}
+                  error={errors.message}
                 />
                 {/* Full width on mobile, intrinsic width on desktop, as in the
                     frames. */}

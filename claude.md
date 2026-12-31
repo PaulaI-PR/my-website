@@ -34,8 +34,6 @@ commented where it is used:
 - Text styles come from the package (`ds-text-h1`, `ds-text-lead`, `ds-text-p`
   …). It has none for body, body-medium or subtle: those live in
   `src/styles.css` as `text-body`, `text-body-medium`, `text-subtle`.
-- No error state on Input/Textarea: message in `helperText`, `aria-invalid` on
-  the field, and the `field-error` class (styles.css) to colour it.
 - No Label component, no icons, no link-styled Button.
 
 ## Layout & responsive widths

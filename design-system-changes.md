@@ -1,7 +1,7 @@
 # Design system change list
 
 Gaps found on the portfolio site with `@pikonen/second-design-system` 0.2.0, in
-priority order. The site is now on 0.2.1. Component changes start in Figma. Proposed prop and component
+priority order. The site is now on 0.3.0. Component changes start in Figma. Proposed prop and component
 names are suggestions.
 
 ## 1. Move Code Connect out of runtime dependencies (done in 0.2.1)
@@ -19,13 +19,10 @@ install it.
 - **Done when:** the site uses no `ds-button` class names and no hand-styled
   text links.
 
-## 3. Error state on Input and Textarea
+## 3. Error state on Input and Textarea (done in 0.3.0)
 
-- **Now:** the site passes the message as `helperText`, sets `aria-invalid` and
-  recolours it with a `.field-error` override of internal class names.
-- **Change:** add an `error` prop that shows the message, styles the field and
-  sets `aria-invalid`.
-- **Done when:** `.field-error` is removed from `src/styles.css`.
+Both take an `error` prop, and the site uses it. The Figma file shows the error
+style for `Input` only; add the same variant to `Textarea`.
 
 ## 4. Icons
 
