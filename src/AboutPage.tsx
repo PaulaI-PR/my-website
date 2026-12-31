@@ -36,7 +36,7 @@ export function AboutPage() {
           />
 
           <div className="flex flex-col gap-32 md:flex-1">
-            <h1 className="font-about-heading text-h1 text-slate-900">
+            <h1 className="text-h1 text-slate-900">
               {content["label.About_Title"]}
             </h1>
             <blockquote className="quote text-slate-900">{content["label.About_Quote"]}</blockquote>
