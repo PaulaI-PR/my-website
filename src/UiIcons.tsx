@@ -1,6 +1,6 @@
-// Inline SVG, like SocialIcons.tsx, so the stroke is currentColor and follows
-// the colour the Button sets. The design system has no icon set, so these are
-// the stopgap until it does — see CLAUDE.md, "no icons".
+// Inline SVG so the stroke is currentColor and follows
+// the colour the Button sets. The design system has no search or close icon, so these are
+// the stopgap until it does — see CLAUDE.md, known gaps.
 
 const svgProps = {
   width: 20,

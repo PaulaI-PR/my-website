@@ -1,6 +1,6 @@
 // Type declarations for @pikonen/second-design-system, which ships plain
 // JavaScript with no .d.ts. Written by hand from the published dist/index.js
-// (0.4.0) — every prop and default below is read from that source, none is
+// (0.5.0) — every prop and default below is read from that source, none is
 // guessed. This file is a stopgap: the types belong in the package itself, and
 // once it ships them this file should be deleted.
 //
@@ -16,6 +16,7 @@ declare module "@pikonen/second-design-system" {
     InputHTMLAttributes,
     JSX,
     ReactNode,
+    SVGProps,
     TextareaHTMLAttributes,
   } from "react";
 
@@ -39,6 +40,14 @@ declare module "@pikonen/second-design-system" {
     variant?: "default" | "muted" | "underlined";
   }
   export function Link(props: LinkProps): JSX.Element;
+
+  export interface IconProps extends SVGProps<SVGSVGElement> {
+    /** Width and height. Default 24. */
+    size?: number;
+  }
+  export function LinkedInIcon(props: IconProps): JSX.Element;
+  export function InstagramIcon(props: IconProps): JSX.Element;
+  export function WhatsAppIcon(props: IconProps): JSX.Element;
 
   /** Props land on the <input>; `className` lands on the wrapper. */
   export interface InputProps extends Omit<InputHTMLAttributes<HTMLInputElement>, "size"> {

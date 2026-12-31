@@ -34,7 +34,8 @@ commented where it is used:
 - Text styles come from the package (`ds-text-h1`, `ds-text-lead`, `ds-text-p`
   …). It has none for body, body-medium or subtle: those live in
   `src/styles.css` as `text-body`, `text-body-medium`, `text-subtle`.
-- No Label component, no icons.
+- No Label component. Icons: only LinkedIn, Instagram and WhatsApp; search and
+  close are local (`src/UiIcons.tsx`).
 
 ## Layout & responsive widths
 - One breakpoint seam: `md:`. The Figma designs provide a mobile frame (~390px)

@@ -1,7 +1,15 @@
 import { useState, type FormEvent } from "react";
-import { Button, Footer, Input, Link, Textarea } from "@pikonen/second-design-system";
+import {
+  Button,
+  Footer,
+  InstagramIcon,
+  Input,
+  LinkedInIcon,
+  Link,
+  Textarea,
+  WhatsAppIcon,
+} from "@pikonen/second-design-system";
 import { useContent } from "./content";
-import { InstagramIcon, LinkedInIcon, WhatsAppIcon, type SocialIcon } from "./SocialIcons";
 import { SiteHeader } from "./SiteHeader";
 
 // Figma: my-website › Contact — Desktop (node 114:692) and Contact — Mobile
@@ -22,7 +30,7 @@ import { SiteHeader } from "./SiteHeader";
 
 // Placeholder hrefs: the design names the three networks but not the profiles.
 // Swap in the real URLs.
-const SOCIAL: { name: string; Icon: SocialIcon; href: string }[] = [
+const SOCIAL: { name: string; Icon: typeof LinkedInIcon; href: string }[] = [
   { name: "LinkedIn", Icon: LinkedInIcon, href: "#" },
   { name: "Instagram", Icon: InstagramIcon, href: "#" },
   { name: "WhatsApp", Icon: WhatsAppIcon, href: "#" },
