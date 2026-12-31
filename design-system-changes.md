@@ -1,16 +1,13 @@
 # Design system change list
 
 Gaps found on the portfolio site with `@pikonen/second-design-system` 0.2.0, in
-priority order. Component changes start in Figma. Proposed prop and component
+priority order. The site is now on 0.2.1. Component changes start in Figma. Proposed prop and component
 names are suggestions.
 
-## 1. Move Code Connect out of runtime dependencies
+## 1. Move Code Connect out of runtime dependencies (done in 0.2.1)
 
-- **Now:** `@figma/code-connect` is listed under `dependencies`, so every
-  consuming app installs it. `npm audit` flags its chain (`glob`, `jsdom`,
-  `parse5`).
-- **Change:** move it to `devDependencies` and release 0.2.1.
-- **Done when:** installing the package adds no Figma tooling.
+`@figma/code-connect` is now under `devDependencies`, so consuming apps no longer
+install it.
 
 ## 2. Links that look like buttons or text links
 
